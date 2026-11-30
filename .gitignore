@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+data/
+SpeechCommands/
+artifacts/
+metrics/
+.ipynb_checkpoints/
+.DS_Store
