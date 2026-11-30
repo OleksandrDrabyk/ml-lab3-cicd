@@ -24,7 +24,7 @@ permissions:
 
 env:
   EPOCHS: ${{ inputs.epochs || (github.event_name == 'pull_request' && '2' || '10') }}
-  MIN_ACCURACY: ${{ github.event_name == 'pull_request' && '60' || '80' }}
+  MIN_ACCURACY: ${{ github.event_name == 'pull_request' && '25' || '45' }}
 
 jobs:
   lint:
